@@ -2,24 +2,24 @@
 #### Creating the Projectile
 Right click the projectile.tscn and click "new inherited scene"
 projectile.tscn is in 
-**Game > Projectile > Definitions
+**Game > Projectile > Definitions**
 
 Name it <weapon*>Projectile
-*(weapon is defined as the weapon name, capitalized per word)
+*(weapon is defined as the weapon name, capitalized per word)*
 
 Put the new projectile in 
-**Game > Projectile > Packed
+**Game > Projectile > Packed**
 
 To edit the stats of the new projectile, make a new resource for the new projectile under the name "ProjectileStats". 
 
 Name the resource as the corresponding ammo type and put it in 
-**Game > Projectile > Resources
+**Game > Projectile > Resources**
 
 You now have a new projectile.
 #### Creating the Weapon
 Right click the Gun.tscn file and click "new inherited scene"
 Gun.tscn is in
-**Game > Tools > Definitions
+**Game > Tools > Definitions**
 
 Name it <weapon*>.tscn
 *(weapon is defined as the weapon name again)*
@@ -30,7 +30,7 @@ Put the new weapon in
 To edit the stats of the new gun, make a new resource for the new projectile under the name "GunStats".
 
 Save it under
-**Game > Tools > Resources
+**Game > Tools > Resources**
 
 You can edit the mag size, ammo reserve, reload speed, and weight of the weapon now.
 
