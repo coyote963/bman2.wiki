@@ -44,3 +44,7 @@ To grab the weapon stats, drag and drop the weapon stats to be used with the wea
 
 To get the tool texture, drag and drop the sprite to be used with the weapon from the 
 **Assets > Weapons** folder.
+
+
+### Note
+Make sure to make the filenames connected to each other somehow to avoid confusion (maybe something like categorizing each file's name under a weapon name? For example, the weapon if the weapon is called "P90Weapon" then the projectile should be called "P90Projectile".)
